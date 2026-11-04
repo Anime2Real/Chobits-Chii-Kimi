@@ -20,6 +20,8 @@
 
 > **说明：本仓库只包含配色与插件脚本，不包含角色插画、Live2D 模型或其他视觉资产。** 配色取自 [Chobits-Chii-DSH](https://github.com/Anime2Real/Chobits-Chii-DSH) 的 MIT 代码；Chobits 与小叽（Chii）的著作权归 CLAMP 及相关权利方所有。
 
+> **自定义主题只在 Kimi Code CLI 的终端界面（TUI）生效。** `kimi web` / 桌面应用的「设置 → 外观」只提供内置的月之亮面、月之暗面和跟随系统，不会读取 `~/.kimi-code/themes/`，因此看不到 `chii-light` / `chii-dark`。请在终端运行 `kimi`，再用 `/theme` 切换。
+
 ## ✨ 功能特性
 
 - **暖色中性配色**：暖奶油底、暖墨文字、低饱和玫瑰点缀，色板收敛到适合长时间阅读的终端对比度

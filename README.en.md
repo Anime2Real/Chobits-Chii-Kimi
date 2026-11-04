@@ -20,6 +20,8 @@
 
 > **This repository ships color values and plugin scripts only. It does not include character artwork, Live2D models, or other visual assets.** The palette is derived from the MIT-licensed code of [Chobits-Chii-DSH](https://github.com/Anime2Real/Chobits-Chii-DSH). Chobits and Chii are © CLAMP and the relevant rights holders.
 
+> **Custom themes only apply to the Kimi Code CLI terminal UI (TUI).** The `kimi web` / desktop app's Settings → Appearance only offers the built-in Moonlight Light, Moonlight Dark, and Follow System options; it does not read `~/.kimi-code/themes/`, so `chii-light` and `chii-dark` do not appear there. Run `kimi` in a terminal and use `/theme` to switch.
+
 ## ✨ Features
 
 - **Neutral warm palette**: warm cream base, warm ink text, and low-saturation rose accents, tuned for comfortable long terminal sessions
