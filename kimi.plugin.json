@@ -1,0 +1,31 @@
+{
+  "name": "chobits-chii",
+  "version": "1.0.0",
+  "description": "Chii-themed warm palette (light and dark) for Kimi Code CLI.",
+  "keywords": [
+    "kimi-code",
+    "kimi-plugin",
+    "theme",
+    "chobits",
+    "chii"
+  ],
+  "author": "Anime2Real",
+  "homepage": "https://github.com/Anime2Real/Chobits-Chii-Kimi",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Chobits Chii",
+    "shortDescription": "小叽暖色主题（明暗双版本）",
+    "longDescription": "将 Chobits-Chii-DSH 的暖奶油、暖墨与低饱和玫瑰配色移植为 Kimi Code CLI 主题，包含 chii-light 与 chii-dark 两套。",
+    "developerName": "Anime2Real",
+    "websiteURL": "https://github.com/Anime2Real/Chobits-Chii-Kimi"
+  },
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "node ./hooks/sync-themes.mjs",
+      "timeout": 5
+    }
+  ]
+}

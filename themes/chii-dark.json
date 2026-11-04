@@ -1,0 +1,19 @@
+{
+  "name": "chii-dark",
+  "displayName": "Chobits Chii (Dark)",
+  "base": "dark",
+  "colors": {
+    "primary": "#e0a3b6",
+    "accent": "#d99aae",
+    "text": "#efe6d8",
+    "textStrong": "#fffaf0",
+    "textDim": "#c6b6a6",
+    "textMuted": "#a4937f",
+    "border": "#6b5c4f",
+    "borderFocus": "#d99aae",
+    "diffGutter": "#8a7a68",
+    "diffMeta": "#a4937f",
+    "roleUser": "#e0a3b6",
+    "shellMode": "#d99aae"
+  }
+}

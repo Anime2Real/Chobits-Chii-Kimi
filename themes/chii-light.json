@@ -1,0 +1,19 @@
+{
+  "name": "chii-light",
+  "displayName": "Chobits Chii (Light)",
+  "base": "light",
+  "colors": {
+    "primary": "#a85f75",
+    "accent": "#b0687f",
+    "text": "#3a332c",
+    "textStrong": "#4a4139",
+    "textDim": "#665a4f",
+    "textMuted": "#83766a",
+    "border": "#8a7a68",
+    "borderFocus": "#b0687f",
+    "diffGutter": "#83766a",
+    "diffMeta": "#665a4f",
+    "roleUser": "#a85f75",
+    "shellMode": "#b0687f"
+  }
+}
