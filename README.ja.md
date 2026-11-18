@@ -180,8 +180,6 @@ NOTICE                    # 配色の出所とキャラクターの権利
 ## 🗺 ロードマップ
 
 - **v1.0.0（現在）**：2 テーマ、プラグインマニフェスト、SessionStart 同期、コマンド、Skill、検証
-- **v1.1**：コントラストとアクセシビリティの点検、高コントラスト / 低彩度バリエーション
-- **v1.2**：オプションのデスクトップマスコット連携（Kimi Hooks → [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot)）。TUI 内には入りません
 - **今後**：Kimi プラグインマーケットへの掲載、ターミナルテーマへの適応拡大
 
 ## 🏠 Anime2Real について

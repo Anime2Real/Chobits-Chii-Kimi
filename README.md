@@ -180,8 +180,6 @@ NOTICE                    # 配色来源与角色权利说明
 ## 🗺 路线图
 
 - **v1.0.0（当前）**：双主题、插件清单、SessionStart 同步、命令、Skill、校验脚本
-- **v1.1**：对比度与无障碍巡检，补充高对比度 / 低饱和变体
-- **v1.2**：可选的桌面小叽联动（Kimi Hooks → [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot)），不进入 TUI 界面
 - **后续**：Kimi 插件市场收录与更多终端主题适配
 
 ## 🏠 关于 Anime2Real

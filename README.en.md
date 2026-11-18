@@ -180,8 +180,6 @@ The installer copies the repository to `$KIMI_CODE_HOME/plugins/managed/chobits-
 ## 🗺 Roadmap
 
 - **v1.0.0 (current)**: dual themes, plugin manifest, SessionStart sync, command, skill, validation
-- **v1.1**: contrast and accessibility pass; high-contrast and low-saturation variants
-- **v1.2**: optional desktop mascot bridge (Kimi hooks → [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot)), outside the TUI
 - **Later**: Kimi plugin marketplace listing and more terminal theme adaptations
 
 ## 🏠 About Anime2Real
