@@ -180,7 +180,6 @@ The installer copies the repository to `$KIMI_CODE_HOME/plugins/managed/chobits-
 ## 🗺 Roadmap
 
 - **v1.0.0 (current)**: dual themes, plugin manifest, SessionStart sync, command, skill, validation
-- **Later**: Kimi plugin marketplace listing and more terminal theme adaptations
 
 ## 🏠 About Anime2Real
 
