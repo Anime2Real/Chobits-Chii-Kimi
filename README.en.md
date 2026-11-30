@@ -187,7 +187,7 @@ The installer copies the repository to `$KIMI_CODE_HOME/plugins/managed/chobits-
 
 - Organization: [github.com/Anime2Real](https://github.com/Anime2Real)
 - Want to see Chii come alive on your desktop: [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) / [release page](https://anime2real.github.io/Chobits-Chii-Mascot-Release/)
-- Want to give her a voice: [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) · [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR)
+- Want to give her a voice: [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) · [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR)
 - Want to see how the model is made: [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D)
 - Want to join in: issues are open on every repository — ideas, bug reports, and PRs are welcome; a star also helps more people find us
 
@@ -199,7 +199,7 @@ The installer copies the repository to `$KIMI_CODE_HOME/plugins/managed/chobits-
 | [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) | Desktop mascot client (Electron + Live2D) |
 | [Chobits-Chii-Mascot-Release](https://github.com/Anime2Real/Chobits-Chii-Mascot-Release) | Public release channel and [product page](https://anime2real.github.io/Chobits-Chii-Mascot-Release/) |
 | [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) | Chii speech synthesis model |
-| [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR) | Chii speech recognition service |
+| [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) | Chii speech recognition service |
 | [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) | Chii Japanese dialogue LLM |
 | [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) | Chii Live2D models and motion assets |
 

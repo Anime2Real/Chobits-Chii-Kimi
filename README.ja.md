@@ -187,7 +187,7 @@ NOTICE                    # 配色の出所とキャラクターの権利
 
 - 組織ページ：[github.com/Anime2Real](https://github.com/Anime2Real)
 - ちぃをデスクトップで動かしたい：[Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) / [配布ページ](https://anime2real.github.io/Chobits-Chii-Mascot-Release/)
-- 声をあげたい：[Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) · [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR)
+- 声をあげたい：[Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) · [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR)
 - モデルの作り方を見たい：[Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D)
 - 参加したい：各リポジトリの issue は常に開いています。アイデア、不具合報告、PR を歓迎します。Star を付けていただけると、より多くの人に見つけてもらえます
 
@@ -199,7 +199,7 @@ NOTICE                    # 配色の出所とキャラクターの権利
 | [Chobits-Chii-Mascot](https://github.com/Anime2Real/Chobits-Chii-Mascot) | デスクトップマスコットクライアント（Electron + Live2D） |
 | [Chobits-Chii-Mascot-Release](https://github.com/Anime2Real/Chobits-Chii-Mascot-Release) | デスクトップマスコットの公開配布チャンネルと[製品ページ](https://anime2real.github.io/Chobits-Chii-Mascot-Release/) |
 | [Chobits-Chii-TTS](https://github.com/Anime2Real/Chobits-Chii-TTS) | ちぃ音声合成モデル |
-| [Chobits-Chii-ASR](https://github.com/Anime2Real/Chobits-Chii-ASR) | ちぃ音声認識サービス |
+| [Chobits-ASR](https://github.com/Anime2Real/Chobits-ASR) | ちぃ音声認識サービス |
 | [Chobits-Chii-LLM](https://github.com/Anime2Real/Chobits-Chii-LLM) | ちぃ日本語対話 LLM |
 | [Chobits-Chii-Live2D](https://github.com/Anime2Real/Chobits-Chii-Live2D) | ちぃの Live2D モデルとモーションアセット |
 
